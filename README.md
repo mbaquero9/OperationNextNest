@@ -85,6 +85,12 @@ You might change:
 
 The goal is to move from following an existing workflow to designing and defending your own analytical approach.
 
+## What I Changed
+
+I changed the Base scenario in Notebook 02 to use a commute weight of `0.50`, a housing weight of `0.10`, and weights of `0.15` for kids, `0.10` for income, and `0.15` for amenities, totaling `1.00`.
+
+After rerunning the notebook, the Base scenario optimally selected 10 neighborhoods. GEOID `371830535251` ranked highest with a weighted score of `0.74361`, an estimated commute of `8.17` minutes, and a median housing value of `$347,700`.
+
 ## Repository Structure
 
 Work through the notebooks in order:
